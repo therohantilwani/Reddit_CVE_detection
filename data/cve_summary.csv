@@ -13,7 +13,6 @@ CVE-2026-151070,3,2026-12-17T14:24:13+00:00,1797517453,PFSENSE;PHP,https://reddi
 CVE-2026-154967,3,2026-12-26T02:53:30+00:00,1798253610,PHP;joomla,https://reddit.com/r/joomla/comments/1ytqbbb/yootheme_pro_and_joom_cck_cve_fixes_important/;https://reddit.com/r/joomla/comments/1ytq9pl/php_patch_and_joomla_yootheme_pro_mandatory_check/;https://reddit.com/r/PHP/comments/1ytq93r/php_patch_and_joomla_yootheme_pro_mandatory_check/
 CVE-2026-155576,3,2026-12-26T02:53:30+00:00,1798253610,PHP;joomla,https://reddit.com/r/joomla/comments/1ytqbbb/yootheme_pro_and_joom_cck_cve_fixes_important/;https://reddit.com/r/joomla/comments/1ytq9pl/php_patch_and_joomla_yootheme_pro_mandatory_check/;https://reddit.com/r/PHP/comments/1ytq93r/php_patch_and_joomla_yootheme_pro_mandatory_check/
 CVE-2026-55877,3,2026-12-16T11:49:33+00:00,1797421773,symfony,https://reddit.com/r/symfony/comments/1ym7r77/cve2026152729_xss_in_symfonyuxicons_via_dtd/;https://reddit.com/r/symfony/comments/1ym7r79/cve2026152730_xss_in_symfonyuxicons_via_nonsvg/;https://reddit.com/r/symfony/comments/1ym7r7d/cve2026152732_xss_in_symfonyuxicons_via_data/
-CVE-2026-102895,2,2026-12-10T16:46:31+00:00,1796921191,netsec;sysadmin,https://reddit.com/r/netsec/comments/1yhnmpb/from_container_on_a_gpu_cloud_to_606m_records/;https://reddit.com/r/sysadmin/comments/1yhnasd/korean_nhn_cloud_breached_via_nvidia_driver_bug/
 CVE-2026-123007,2,2026-12-10T20:56:07+00:00,1796936167,HomeNetworking;netsec,https://reddit.com/r/HomeNetworking/comments/1ylynwz/ip_forwarding_behind_nat/;https://reddit.com/r/netsec/comments/1yhtd2g/microsoft_releases_outofband_patch_for_actively/
 CVE-2026-123158,2,2026-12-17T19:11:36+00:00,1797534696,PostgreSQL;netsec,https://reddit.com/r/netsec/comments/1yqeumr/the_one_finding_in_21075_that_attackers_already/;https://reddit.com/r/PostgreSQL/comments/1ynawk0/pgbouncer_bug_let_attackers_log_in_with_the/
 CVE-2026-134064,2,2026-12-11T11:08:25+00:00,1796987305,sysadmin,https://reddit.com/r/sysadmin/comments/1ylhnan/windows_server_2022_and_iis_patching/;https://reddit.com/r/sysadmin/comments/1yi8yga/cve2026105519_patching_for_windows_11/
@@ -30,6 +29,7 @@ CVE-2025-20674,1,2026-12-24T12:53:56+00:00,1798116836,homelab,https://reddit.com
 CVE-2025-46337,1,2026-12-18T07:22:14+00:00,1797578534,PHP,https://reddit.com/r/PHP/comments/1ynpih7/cisa_has_been_made_aware_of_the_sql_injection/
 CVE-2025-55182,1,2026-12-10T17:54:08+00:00,1796925248,sysadmin,https://reddit.com/r/sysadmin/comments/1yhozht/react2keys_grabbed_50k_credentials_from_env_vars/
 CVE-2025-64446,1,2026-12-17T12:17:57+00:00,1797509877,sysadmin,https://reddit.com/r/sysadmin/comments/1yn1boo/fortiweb_cve2026142383_is_being_exploited_to/
+CVE-2026-102895,1,2026-12-10T16:59:51+00:00,1796921991,netsec,https://reddit.com/r/netsec/comments/1yhnmpb/from_container_on_a_gpu_cloud_to_606m_records/
 CVE-2026-111186,1,2026-12-10T19:00:52+00:00,1796929252,Python,https://reddit.com/r/Python/comments/1yhqmes/critical_unpatched_vulnerabilities_in_orjson/
 CVE-2026-114015,1,2026-12-21T20:59:13+00:00,1797886753,mac,https://reddit.com/r/mac/comments/1yqhs97/macos_golden_gate_2731_released/
 CVE-2026-116472,1,2026-12-21T14:19:04+00:00,1797862744,kubernetes,https://reddit.com/r/kubernetes/comments/1yq7z4z/nine_months_after_ingressnginx_eol_36_upstream/
@@ -85,6 +85,7 @@ CVE-2026-157638,1,2026-12-24T12:53:22+00:00,1798116802,netsec,https://reddit.com
 CVE-2026-159651,1,2026-12-24T21:19:05+00:00,1798147145,debian,https://reddit.com/r/debian/comments/1ysvo2b/backdoor_reportedly_found_in_debians_anacron_2346/
 CVE-2026-15976,1,2026-12-16T14:21:26+00:00,1797430886,netsec,https://reddit.com/r/netsec/comments/1ymargd/cve202615976_critical_unauthenticated_rce_in/
 CVE-2026-18408,1,2026-12-10T22:07:22+00:00,1796940442,PostgreSQL,https://reddit.com/r/PostgreSQL/comments/1yhuz5x/pgadmin_4_a_crafted_plainformat_backup_could_run/
+CVE-2026-21390,1,2026-12-19T04:30:17+00:00,1797654617,Gitea,https://reddit.com/r/Gitea/comments/1yof2ei/cve202621390_it_was_possible_for_an_attacker_to/
 CVE-2026-25621,1,2026-12-14T16:24:14+00:00,1797265454,netsec,https://reddit.com/r/netsec/comments/1ykr3d5/another_look_at_arista_ngfw_five_bugs_in_1750/
 CVE-2026-27753,1,2026-12-26T23:03:35+00:00,1798326215,HomeNetworking,https://reddit.com/r/HomeNetworking/comments/1yud0nd/vlan_planning_for_new_home/
 CVE-2026-41940,1,2026-12-16T15:58:16+00:00,1797436696,netsec,https://reddit.com/r/netsec/comments/1ymd163/shellpanel_github_ci_hijacked_to_exploit/
